@@ -1,0 +1,474 @@
+{
+  "barang": [
+    {
+      "id_barang": 1,
+      "nama": "Laptop Dell Inspiron 15",
+      "harga": 8500000,
+      "stok": 15,
+      "created_at": "2026-01-05 10:30:00",
+      "updated_at": "2026-03-28 14:20:00"
+    },
+    {
+      "id_barang": 2,
+      "nama": "Monitor LG 24 inch FHD",
+      "harga": 2200000,
+      "stok": 32,
+      "created_at": "2026-01-10 09:15:00",
+      "updated_at": "2026-03-25 11:45:00"
+    },
+    {
+      "id_barang": 3,
+      "nama": "Keyboard Mechanical RGB",
+      "harga": 850000,
+      "stok": 48,
+      "created_at": "2026-01-15 14:00:00",
+      "updated_at": "2026-03-20 16:30:00"
+    },
+    {
+      "id_barang": 4,
+      "nama": "Mouse Logitech Wireless",
+      "harga": 350000,
+      "stok": 65,
+      "created_at": "2026-01-20 11:20:00",
+      "updated_at": "2026-03-18 10:10:00"
+    },
+    {
+      "id_barang": 5,
+      "nama": "Headphone Sony WH-1000XM4",
+      "harga": 3500000,
+      "stok": 12,
+      "created_at": "2026-02-01 13:45:00",
+      "updated_at": "2026-03-28 09:50:00"
+    },
+    {
+      "id_barang": 6,
+      "nama": "Webcam Logitech C920",
+      "harga": 1200000,
+      "stok": 28,
+      "created_at": "2026-02-05 08:30:00",
+      "updated_at": "2026-03-22 15:00:00"
+    },
+    {
+      "id_barang": 7,
+      "nama": "SSD Samsung 970 EVO 1TB",
+      "harga": 1800000,
+      "stok": 42,
+      "created_at": "2026-02-10 10:15:00",
+      "updated_at": "2026-03-25 12:30:00"
+    },
+    {
+      "id_barang": 8,
+      "nama": "RAM DDR4 16GB Corsair",
+      "harga": 1100000,
+      "stok": 35,
+      "created_at": "2026-02-15 14:45:00",
+      "updated_at": "2026-03-20 08:20:00"
+    },
+    {
+      "id_barang": 9,
+      "nama": "Power Supply 650W Seasonic",
+      "harga": 1500000,
+      "stok": 18,
+      "created_at": "2026-02-20 09:00:00",
+      "updated_at": "2026-03-28 13:45:00"
+    },
+    {
+      "id_barang": 10,
+      "nama": "CPU Cooler Arctic Freezer",
+      "harga": 650000,
+      "stok": 25,
+      "created_at": "2026-02-25 11:30:00",
+      "updated_at": "2026-03-26 10:00:00"
+    }
+  ],
+  "barang_masuk": [
+    {
+      "id_masuk": 1,
+      "id_barang": 1,
+      "nama": "Laptop Dell Inspiron 15",
+      "tanggal": "2026-03-01",
+      "harga": 8500000,
+      "jumlah": 5,
+      "created_at": "2026-03-01 08:00:00"
+    },
+    {
+      "id_masuk": 2,
+      "id_barang": 2,
+      "nama": "Monitor LG 24 inch FHD",
+      "tanggal": "2026-03-01",
+      "harga": 2200000,
+      "jumlah": 10,
+      "created_at": "2026-03-01 09:30:00"
+    },
+    {
+      "id_masuk": 3,
+      "id_barang": 3,
+      "nama": "Keyboard Mechanical RGB",
+      "tanggal": "2026-03-02",
+      "harga": 850000,
+      "jumlah": 15,
+      "created_at": "2026-03-02 10:15:00"
+    },
+    {
+      "id_masuk": 4,
+      "id_barang": 4,
+      "nama": "Mouse Logitech Wireless",
+      "tanggal": "2026-03-02",
+      "harga": 350000,
+      "jumlah": 20,
+      "created_at": "2026-03-02 11:45:00"
+    },
+    {
+      "id_masuk": 5,
+      "id_barang": 5,
+      "nama": "Headphone Sony WH-1000XM4",
+      "tanggal": "2026-03-03",
+      "harga": 3500000,
+      "jumlah": 8,
+      "created_at": "2026-03-03 08:30:00"
+    },
+    {
+      "id_masuk": 6,
+      "id_barang": 6,
+      "nama": "Webcam Logitech C920",
+      "tanggal": "2026-03-03",
+      "harga": 1200000,
+      "jumlah": 12,
+      "created_at": "2026-03-03 09:45:00"
+    },
+    {
+      "id_masuk": 7,
+      "id_barang": 7,
+      "nama": "SSD Samsung 970 EVO 1TB",
+      "tanggal": "2026-03-05",
+      "harga": 1800000,
+      "jumlah": 18,
+      "created_at": "2026-03-05 10:00:00"
+    },
+    {
+      "id_masuk": 8,
+      "id_barang": 8,
+      "nama": "RAM DDR4 16GB Corsair",
+      "tanggal": "2026-03-05",
+      "harga": 1100000,
+      "jumlah": 22,
+      "created_at": "2026-03-05 11:20:00"
+    },
+    {
+      "id_masuk": 9,
+      "id_barang": 9,
+      "nama": "Power Supply 650W Seasonic",
+      "tanggal": "2026-03-10",
+      "harga": 1500000,
+      "jumlah": 10,
+      "created_at": "2026-03-10 09:15:00"
+    },
+    {
+      "id_masuk": 10,
+      "id_barang": 10,
+      "nama": "CPU Cooler Arctic Freezer",
+      "tanggal": "2026-03-10",
+      "harga": 650000,
+      "jumlah": 15,
+      "created_at": "2026-03-10 10:30:00"
+    }
+  ],
+  "barang_keluar": [
+    {
+      "id_keluar": 1,
+      "id_barang": 1,
+      "nama": "Laptop Dell Inspiron 15",
+      "tanggal": "2026-03-05",
+      "harga": 8500000,
+      "jumlah": 2,
+      "created_at": "2026-03-05 14:00:00"
+    },
+    {
+      "id_keluar": 2,
+      "id_barang": 2,
+      "nama": "Monitor LG 24 inch FHD",
+      "tanggal": "2026-03-06",
+      "harga": 2200000,
+      "jumlah": 3,
+      "created_at": "2026-03-06 10:45:00"
+    },
+    {
+      "id_keluar": 3,
+      "id_barang": 3,
+      "nama": "Keyboard Mechanical RGB",
+      "tanggal": "2026-03-07",
+      "harga": 850000,
+      "jumlah": 5,
+      "created_at": "2026-03-07 09:20:00"
+    },
+    {
+      "id_keluar": 4,
+      "id_barang": 4,
+      "nama": "Mouse Logitech Wireless",
+      "tanggal": "2026-03-08",
+      "harga": 350000,
+      "jumlah": 8,
+      "created_at": "2026-03-08 11:00:00"
+    },
+    {
+      "id_keluar": 5,
+      "id_barang": 5,
+      "nama": "Headphone Sony WH-1000XM4",
+      "tanggal": "2026-03-10",
+      "harga": 3500000,
+      "jumlah": 2,
+      "created_at": "2026-03-10 13:30:00"
+    },
+    {
+      "id_keluar": 6,
+      "id_barang": 6,
+      "nama": "Webcam Logitech C920",
+      "tanggal": "2026-03-12",
+      "harga": 1200000,
+      "jumlah": 4,
+      "created_at": "2026-03-12 10:15:00"
+    },
+    {
+      "id_keluar": 7,
+      "id_barang": 7,
+      "nama": "SSD Samsung 970 EVO 1TB",
+      "tanggal": "2026-03-15",
+      "harga": 1800000,
+      "jumlah": 6,
+      "created_at": "2026-03-15 09:45:00"
+    },
+    {
+      "id_keluar": 8,
+      "id_barang": 8,
+      "nama": "RAM DDR4 16GB Corsair",
+      "tanggal": "2026-03-18",
+      "harga": 1100000,
+      "jumlah": 7,
+      "created_at": "2026-03-18 11:30:00"
+    },
+    {
+      "id_keluar": 9,
+      "id_barang": 9,
+      "nama": "Power Supply 650W Seasonic",
+      "tanggal": "2026-03-20",
+      "harga": 1500000,
+      "jumlah": 3,
+      "created_at": "2026-03-20 14:00:00"
+    },
+    {
+      "id_keluar": 10,
+      "id_barang": 10,
+      "nama": "CPU Cooler Arctic Freezer",
+      "tanggal": "2026-03-22",
+      "harga": 650000,
+      "jumlah": 4,
+      "created_at": "2026-03-22 10:20:00"
+    }
+  ],
+  "purchase_order": [
+    {
+      "id_po": "PO-20260301-0001",
+      "nomor_po": "PO-20260301-0001",
+      "tanggal_order": "2026-03-01",
+      "tanggal_due": "2026-03-15",
+      "customer": "PT Maju Jaya",
+      "total": 64500000,
+      "status": "Selesai",
+      "keterangan": "Komputer & Monitor",
+      "created_at": "2026-03-01 08:00:00",
+      "updated_at": "2026-03-10 15:30:00"
+    },
+    {
+      "id_po": "PO-20260302-0002",
+      "nomor_po": "PO-20260302-0002",
+      "tanggal_order": "2026-03-02",
+      "tanggal_due": "2026-03-16",
+      "customer": "CV Teknologi Maju",
+      "total": 19750000,
+      "status": "Selesai",
+      "keterangan": "Keyboard & Mouse",
+      "created_at": "2026-03-02 09:15:00",
+      "updated_at": "2026-03-12 14:00:00"
+    },
+    {
+      "id_po": "PO-20260305-0003",
+      "nomor_po": "PO-20260305-0003",
+      "tanggal_order": "2026-03-05",
+      "tanggal_due": "2026-04-05",
+      "customer": "PT Elektronik Makmur",
+      "total": 42400000,
+      "status": "Diproses",
+      "keterangan": "Audio & Webcam",
+      "created_at": "2026-03-05 10:30:00",
+      "updated_at": "2026-03-28 11:20:00"
+    },
+    {
+      "id_po": "PO-20260310-0004",
+      "nomor_po": "PO-20260310-0004",
+      "tanggal_order": "2026-03-10",
+      "tanggal_due": "2026-04-10",
+      "customer": "PT Komponen Digital",
+      "total": 56600000,
+      "status": "Dikirim",
+      "keterangan": "Storage & RAM",
+      "created_at": "2026-03-10 11:45:00",
+      "updated_at": "2026-03-25 09:50:00"
+    },
+    {
+      "id_po": "PO-20260315-0005",
+      "nomor_po": "PO-20260315-0005",
+      "tanggal_order": "2026-03-15",
+      "tanggal_due": "2026-04-15",
+      "customer": "CV Perangkat Komputer",
+      "total": 24750000,
+      "status": "Selesai",
+      "keterangan": "Power Supply & Cooling",
+      "created_at": "2026-03-15 08:20:00",
+      "updated_at": "2026-03-28 13:45:00"
+    }
+  ],
+  "purchase_order_detail": [
+    {
+      "id_detail": 1,
+      "id_po": "PO-20260301-0001",
+      "id_barang": 1,
+      "nama_barang": "Laptop Dell Inspiron 15",
+      "jumlah": 5,
+      "harga_satuan": 8500000,
+      "subtotal": 42500000
+    },
+    {
+      "id_detail": 2,
+      "id_po": "PO-20260301-0001",
+      "id_barang": 2,
+      "nama_barang": "Monitor LG 24 inch FHD",
+      "jumlah": 10,
+      "harga_satuan": 2200000,
+      "subtotal": 22000000
+    },
+    {
+      "id_detail": 3,
+      "id_po": "PO-20260302-0002",
+      "id_barang": 3,
+      "nama_barang": "Keyboard Mechanical RGB",
+      "jumlah": 15,
+      "harga_satuan": 850000,
+      "subtotal": 12750000
+    },
+    {
+      "id_detail": 4,
+      "id_po": "PO-20260302-0002",
+      "id_barang": 4,
+      "nama_barang": "Mouse Logitech Wireless",
+      "jumlah": 20,
+      "harga_satuan": 350000,
+      "subtotal": 7000000
+    },
+    {
+      "id_detail": 5,
+      "id_po": "PO-20260305-0003",
+      "id_barang": 5,
+      "nama_barang": "Headphone Sony WH-1000XM4",
+      "jumlah": 8,
+      "harga_satuan": 3500000,
+      "subtotal": 28000000
+    },
+    {
+      "id_detail": 6,
+      "id_po": "PO-20260305-0003",
+      "id_barang": 6,
+      "nama_barang": "Webcam Logitech C920",
+      "jumlah": 12,
+      "harga_satuan": 1200000,
+      "subtotal": 14400000
+    },
+    {
+      "id_detail": 7,
+      "id_po": "PO-20260310-0004",
+      "id_barang": 7,
+      "nama_barang": "SSD Samsung 970 EVO 1TB",
+      "jumlah": 18,
+      "harga_satuan": 1800000,
+      "subtotal": 32400000
+    },
+    {
+      "id_detail": 8,
+      "id_po": "PO-20260310-0004",
+      "id_barang": 8,
+      "nama_barang": "RAM DDR4 16GB Corsair",
+      "jumlah": 22,
+      "harga_satuan": 1100000,
+      "subtotal": 24200000
+    },
+    {
+      "id_detail": 9,
+      "id_po": "PO-20260315-0005",
+      "id_barang": 9,
+      "nama_barang": "Power Supply 650W Seasonic",
+      "jumlah": 10,
+      "harga_satuan": 1500000,
+      "subtotal": 15000000
+    },
+    {
+      "id_detail": 10,
+      "id_po": "PO-20260315-0005",
+      "id_barang": 10,
+      "nama_barang": "CPU Cooler Arctic Freezer",
+      "jumlah": 15,
+      "harga_satuan": 650000,
+      "subtotal": 9750000
+    }
+  ],
+  "invoice": [
+    {
+      "id_invoice": 1,
+      "nomor_invoice": "INV-20260301-0001",
+      "id_po": "PO-20260301-0001",
+      "tanggal_invoice": "2026-03-01",
+      "total": 64500000,
+      "status": "Lunas",
+      "created_at": "2026-03-01 08:00:00",
+      "updated_at": "2026-03-10 15:30:00"
+    },
+    {
+      "id_invoice": 2,
+      "nomor_invoice": "INV-20260302-0002",
+      "id_po": "PO-20260302-0002",
+      "tanggal_invoice": "2026-03-02",
+      "total": 19750000,
+      "status": "Lunas",
+      "created_at": "2026-03-02 09:15:00",
+      "updated_at": "2026-03-12 14:00:00"
+    },
+    {
+      "id_invoice": 3,
+      "nomor_invoice": "INV-20260305-0003",
+      "id_po": "PO-20260305-0003",
+      "tanggal_invoice": "2026-03-05",
+      "total": 42400000,
+      "status": "Belum Lunas",
+      "created_at": "2026-03-05 10:30:00",
+      "updated_at": "2026-03-28 11:20:00"
+    },
+    {
+      "id_invoice": 4,
+      "nomor_invoice": "INV-20260310-0004",
+      "id_po": "PO-20260310-0004",
+      "tanggal_invoice": "2026-03-10",
+      "total": 56600000,
+      "status": "Belum Lunas",
+      "created_at": "2026-03-10 11:45:00",
+      "updated_at": "2026-03-25 09:50:00"
+    },
+    {
+      "id_invoice": 5,
+      "nomor_invoice": "INV-20260315-0005",
+      "id_po": "PO-20260315-0005",
+      "tanggal_invoice": "2026-03-15",
+      "total": 24750000,
+      "status": "Lunas",
+      "created_at": "2026-03-15 08:20:00",
+      "updated_at": "2026-03-28 13:45:00"
+    }
+  ]
+}
